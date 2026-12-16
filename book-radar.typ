@@ -1,7 +1,7 @@
 #import "lib/lib.typ": *
 
 #cover(info)
-#contents(depth: 1, info: info)
+#contents(depth: 2, info: info)
 
 #let chapter(filename) = {
   include filename
@@ -15,4 +15,5 @@
 #chapter("05-信号处理3.typ")
 #chapter("06-空间配准.typ")
 #chapter("07-时间配准.typ")
+#chapter("08-附录.typ")
 #chapter("matlab-radar.typ")
